@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Quiz | Consistency.AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">Consistency<span>.AI</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="quiz.html" class="active">Quiz</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-hero">
+    <span class="tag">TEST YOUR KNOWLEDGE</span>
+    <h1>Python <span>Knowledge Quiz</span></h1>
+    <p>Challenge yourself with beginner-friendly Python questions and learn from every answer.</p>
+</section>
+
+<main class="quiz-section">
+    <div class="quiz-card" id="quizContainer">
+        <div class="quiz-top">
+            <span class="tag">PYTHON BEGINNER QUIZ</span>
+            <span class="score-label">Score: <strong id="score">0</strong></span>
+        </div>
+
+        <div class="progress-info">
+            <span id="questionNumber">Question 1 of 10</span>
+            <span id="progressPercent">10%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <h2 id="questionText">Loading question...</h2>
+        <div id="answerOptions" class="answer-options"></div>
+
+        <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+        <div id="explanation" class="explanation"></div>
+
+        <button id="nextButton" class="btn btn-primary full-btn" disabled>Next Question →</button>
+    </div>
+
+    <div class="quiz-result hidden" id="resultCard">
+        <div class="result-icon">🏆</div>
+        <h2>Quiz Completed!</h2>
+        <p>Your final score is</p>
+        <div class="final-score" id="finalScore">0 / 10</div>
+        <p id="resultMessage"></p>
+        <button id="restartButton" class="btn btn-primary">Restart Quiz ↻</button>
+    </div>
+</main>
+
+<footer class="footer">
+    <h3>Consistency<span>.AI</span></h3>
+    <p>Learn consistently. Practise daily. Grow confidently.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="faq.html">FAQ</a>
+    </div>
+    <p class="copyright">© 2026 Consistency.AI. All rights reserved.</p>
+</footer>
+</body>
+</html>
